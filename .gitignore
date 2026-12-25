@@ -26,3 +26,8 @@ scratch/
 # Original DOS game files & extracted/remastered assets (kept locally only)
 sm/
 assets/
+
+# Code Graph DB
+code_graph.db
+code_graph.db-wal
+code_graph.db-shm
